@@ -37,4 +37,4 @@ function matches(el){const value=norm(q.value.trim());if(value&&!norm(el.dataset
 function update(){let count=0,shown=new Set();for(const el of cards){const yes=matches(el);el.hidden=!yes;if(yes){count++;shown.add(el.id);}}for(const row of rows)row.hidden=!shown.has(row.dataset.ref);counter.textContent=`${count} de ${cards.length} fichas visibles.`;document.getElementById('noindex').hidden=count>0;}
 [q,cat,date,...choices].forEach(el=>el.addEventListener(el.type==='search'?'input':'change',update));document.getElementById('reset').addEventListener('click',()=>{q.value='';cat.value='';date.value='';choices.forEach(x=>x.checked=false);update();});
 update();})();
-</script></main></body></html>
+</script></main><script data-goatcounter="https://agenda-arcoiris.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script></body></html>
